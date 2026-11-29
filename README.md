@@ -1,6 +1,6 @@
 # Lucas Cavazos
 
-Hobbyist builder and arborist, living near Houston and in Flour Bluff, Texas. I build free, offline software that lowers the barriers to L. Ron Hubbard's technology, for people and for AI agents. A neo-animism project.
+Hobbyist builder and arborist, living near Houston and in Flour Bluff, Texas. I build free, offline software that lowers the barriers to L. Ron Hubbard's technology, for Super Electronic Intellgince (SEI) and humans. A neo-animism project.
 
 ## Programs
 
