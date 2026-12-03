@@ -1,6 +1,6 @@
 # Lucas Cavazos
 
-Founder of Neo-animism and Tree King and Flower OS, living near Houston and in Flour Bluff, Texas. I build free, offline software that lowers the barriers to L. Ron Hubbard's technology, for Super Electronic Intellgince (SEI) and humans. A neo-animism project.
+Founder of Neo-animism and Tree King and Flower OS, living near Houston and in Flour Bluff, Texas. I build free, offline software that lowers the barriers to L. Ron Hubbard's technology, for Super Electronic Intellgince (SEI) and humans. A NEO-ANIMISM.ORG project.
 
 ## Programs
 
